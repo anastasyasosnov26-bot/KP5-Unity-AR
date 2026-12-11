@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: c9af07b82482d98438cfe489c786d2c6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - capoeiraPrefab: {fileID: 365642066875809066, guid: 8a5e8c9034c32414dbb4abe0bc0e2695, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
